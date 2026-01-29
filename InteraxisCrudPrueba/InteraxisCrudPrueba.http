@@ -1,0 +1,6 @@
+@InteraxisCrudPrueba_HostAddress = http://localhost:5101
+
+GET {{InteraxisCrudPrueba_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
